@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Spotify API Lab is an independent desktop tool for learning the Spotify Web API and building playlists around a target tempo.">
+  <title>Spotify API Lab</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: system-ui, sans-serif;
+      background: #141a25;
+      color: #f7f8fb;
+    }
+    body { margin: 0; }
+    main { max-width: 52rem; margin: auto; padding: clamp(3rem, 10vw, 7rem) 1.5rem 3rem; }
+    h1 { margin: 0; font-size: clamp(2.65rem, 7vw, 5.25rem); line-height: 1.05; letter-spacing: -.065em; }
+    h2 { margin: 0 0 .7rem; font-size: 1.4rem; }
+    p, li { line-height: 1.65; color: #d1d9e7; }
+    .intro { max-width: 37rem; margin: 1.2rem 0 0; font-size: 1.2rem; }
+    section { margin-top: 2.7rem; }
+    p { margin: 0; }
+    ol { padding-left: 1.5rem; margin-bottom: 0; }
+    li + li { margin-top: .35rem; }
+    .credit { border-left: .25rem solid #f6bd73; background: #202939; padding: 1.15rem 1.4rem; border-radius: .2rem .7rem .7rem .2rem; }
+    a { color: #ffcd8b; text-underline-offset: .18em; }
+    a:hover { color: #ffe2bd; }
+    a:focus-visible { outline: 2px solid #ffcd8b; outline-offset: 4px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Spotify API Lab</h1>
+    <p class="intro">An independent desktop tool for learning the Spotify Web API and building playlists around a target tempo.</p>
+
+    <section class="credit" aria-labelledby="tempo-data">
+      <h2 id="tempo-data">Tempo data</h2>
+      <p>Tempo data for the lab’s optional BPM lookup comes from <a href="https://getsongbpm.com/">GetSongBPM</a>. You can review each match or enter the BPM manually.</p>
+    </section>
+
+    <section aria-labelledby="workflow">
+      <h2 id="workflow">How the lab works</h2>
+      <p>The lab runs on your computer. Try the workflow with fictional tracks in demo mode, or connect your Spotify account to work with your own library.</p>
+      <ol>
+        <li>Import tracks from a playlist or Liked Songs.</li>
+        <li>Look up and review a track’s BPM, or enter it yourself.</li>
+        <li>Set a target BPM and preview the matching tracks before creating a playlist.</li>
+      </ol>
+    </section>
+  </main>
+</body>
+</html>
